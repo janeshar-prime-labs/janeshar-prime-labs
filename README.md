@@ -18,16 +18,16 @@ SETUP
 
 <p align="center"><img src="assets/skills.svg" width="100%" alt="Skills" /></p>
 
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="assets/connect.svg" width="100%" alt="Let's build quality together. Get in touch." /></a>
+<a href="https://www.linkedin.com/in/janesharakhtar"><img src="assets/connect.svg" width="100%" alt="Let's build quality together. Get in touch." /></a>
 
 <br />
 
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-ff8a3d?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/janesharakhtar"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:jakhtar491@gmail.com"><img src="https://img.shields.io/badge/Email-ff8a3d?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 <br /><br />
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0a101e&border_radius=24" alt="GitHub stats" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0a101e&border_radius=24" alt="Top languages" />
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=janeshar-prime-labs&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0a101e&border_radius=24" alt="GitHub stats" />
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=janeshar-prime-labs&layout=compact&theme=tokyonight&hide_border=true&bg_color=0a101e&border_radius=24" alt="Top languages" />
 
 </div>
